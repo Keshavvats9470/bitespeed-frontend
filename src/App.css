@@ -1,0 +1,86 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+.flow-wrapper {
+  flex: 1;
+  position: relative;
+  background: white;
+}
+
+.sidebar {
+  width: 250px;
+  border-left: 1px solid #ddd;
+  padding: 10px;
+  background: #fff;
+}
+
+.save-btn {
+  position: absolute;
+  top: 10px;
+  right: 260px;
+  background: #fff;
+  border: 1px solid #3b82f6;
+  border-radius: 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.drop-highlight {
+  position: absolute;
+  inset: 0;
+  border: 2px dashed #3b82f6;
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.message-node {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  min-width: 180px;
+  font-family: sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.message-header {
+  background: #a7f3d0;
+  padding: 6px 10px;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+}
+
+.message-body {
+  padding: 8px 10px;
+}
+
+.handle {
+  background: #333;
+  width: 8px;
+  height: 8px;
+}
+.nodes-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.node-item {
+  border: 1px solid #3b82f6;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+  cursor: grab;
+  background: #fff;
+}
+.settings-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.settings-panel textarea {
+  width: 100%;
+  min-height: 60px;
+  padding: 6px;
+}
